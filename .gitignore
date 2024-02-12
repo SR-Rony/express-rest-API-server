@@ -53,8 +53,6 @@
 /config_fips.gypi
 
 # === Rules for MSVS artifacts ===
-.env
-/.env
 Debug/
 Release/
 *.sln
@@ -169,3 +167,4 @@ __pycache__
 
 # === Rules for C++ development ===
 compile_commands.json
+config.bat
